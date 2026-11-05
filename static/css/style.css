@@ -198,3 +198,6 @@ body{padding-bottom:66px}
 .social-row{display:flex;flex-wrap:wrap;gap:8px}
 .social-row a{display:inline-block;margin:0;padding:6px 12px;background:var(--soft);border:1px solid var(--line);border-radius:100px;font-size:12.5px;font-weight:600;color:var(--pine);text-decoration:none;font-family:'Karla'}
 .social-row a:hover{background:var(--pine);color:#fff;border-color:var(--pine)}
+.areas.nb{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+@media(max-width:360px){footer .wrap,.cards,.why,.factors,.steps,.areas{grid-template-columns:1fr}.twocol>*{min-width:0}}
+.twocol>*,.cards>*,.boxgrid>*,.localgrid>*,.why>*,.factors>*,.steps>*,.areas>*{min-width:0}
